@@ -1,2 +1,1 @@
-This is Branch 2.
-This branch is created for practicing Git commits.
+Branch 2 is independent from Branch 1.
