@@ -1,0 +1,4 @@
+Branch 1 Features:
+- Separate development
+- Independent commits
+- Git branching practice
